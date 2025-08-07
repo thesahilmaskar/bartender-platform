@@ -1,0 +1,38 @@
+{
+  "1753848713698": {
+    "id": "1753848713698",
+    "username": "Sahil",
+    "password": "$2b$10$SLZ4l/MSAij17GxHBDJFOu715TpoAnN5F0qIYIsZaUu5Xw51Qluai",
+    "role": "user"
+  },
+  "1753849324366": {
+    "id": "1753849324366",
+    "username": "sham",
+    "password": "$2b$10$wXw60yg55jMJnCSUe6bLQu3/1TEzMlQ4VOJE99zGkRSuF0AtBw9A.",
+    "role": "bartender"
+  },
+  "1753871322735": {
+    "id": "1753871322735",
+    "username": "Kunal",
+    "password": "$2b$10$6QSiIZXFUGi7ySIL3QwbGu/HduuSyptbA0/.cxAHY1e31DlGtFOFa",
+    "role": "user"
+  },
+  "1754055593084": {
+    "id": "1754055593084",
+    "username": "Nama",
+    "password": "$2b$10$TxZ05apFZujL49afk/fpneGVVY39VvVEiTNevfZ5g9X/B.IlF.doW",
+    "role": "user"
+  },
+  "1754545983597": {
+    "id": "1754545983597",
+    "username": "Deva",
+    "password": "$2b$10$nbmXR7.i9aXJfcSZD4ifj.zETTGRdJB6KXH7w4BIX2AJ6Qv80rw.e",
+    "role": "user"
+  },
+  "1754546220933": {
+    "id": "1754546220933",
+    "username": "Neha",
+    "password": "$2b$10$zEcJyGyGGjyQqCxnn6gkQe8C0HRhjsj3lXSdiFXONVB8jim8qijf6",
+    "role": "user"
+  }
+}
